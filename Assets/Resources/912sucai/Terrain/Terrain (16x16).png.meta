@@ -1,0 +1,1324 @@
+fileFormatVersion: 2
+guid: 03da49793d4087940ace22ab1e7d7d32
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Terrain (16x16)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      physicsShape:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c3dad51fac7c4444ab51445da0cd699
+      internalID: -2028459688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      physicsShape:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd2dddd00ab9fa4fba9cadc519f4629
+      internalID: -1434945956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      physicsShape:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1763542f7494ced4da1bb800e92fd264
+      internalID: -167943155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 171
+        width: 48
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 2.5}
+        - {x: -24, y: -2.5}
+        - {x: 24, y: -2.5}
+        - {x: 24, y: 2.5}
+      physicsShape:
+      - - {x: -24, y: 2.5}
+        - {x: -24, y: -2.5}
+        - {x: 24, y: -2.5}
+        - {x: 24, y: 2.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74d74772f802fb24fb95b2d7f05e379e
+      internalID: 168519024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 155
+        width: 48
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 2.5}
+        - {x: -24, y: -2.5}
+        - {x: 24, y: -2.5}
+        - {x: 24, y: 2.5}
+      physicsShape:
+      - - {x: -24, y: 2.5}
+        - {x: -24, y: -2.5}
+        - {x: 24, y: -2.5}
+        - {x: 24, y: 2.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e24969310205c8147a574a05f2c0a6bf
+      internalID: -1953536470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_5
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 139
+        width: 48
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 2.5}
+        - {x: -24, y: -2.5}
+        - {x: 24, y: -2.5}
+        - {x: 24, y: 2.5}
+      physicsShape:
+      - - {x: -24, y: 2.5}
+        - {x: -24, y: -2.5}
+        - {x: 24, y: -2.5}
+        - {x: 24, y: 2.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbefe57037b76cc4da32630275ecb1ae
+      internalID: -335040982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      physicsShape:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dbb8726553c7bb46bc637d7353549dc
+      internalID: 63201490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_7
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      physicsShape:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c9aa49a91a609544a42968087af0716
+      internalID: -1634030784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_8
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 64
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 24}
+        - {x: -8, y: -24}
+        - {x: 8, y: -24}
+        - {x: 8, y: 24}
+      physicsShape:
+      - - {x: -8, y: 24}
+        - {x: -8, y: -24}
+        - {x: 8, y: -24}
+        - {x: 8, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14a93a34f87bef14f9ef6fcf8ede57ac
+      internalID: -740542615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_9
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 64
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 24}
+        - {x: -24, y: -24}
+        - {x: 24, y: -24}
+        - {x: 24, y: 24}
+      physicsShape:
+      - - {x: -24, y: 24}
+        - {x: -24, y: -24}
+        - {x: 24, y: -24}
+        - {x: 24, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e599d52bcabf7499593a3e99481bc3
+      internalID: 1564784460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      physicsShape:
+      - - {x: -23.5, y: 24}
+        - {x: -23.5, y: -24}
+        - {x: 23.5, y: -24}
+        - {x: 23.5, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b96fd612587e9543953aff32f81c7ab
+      internalID: 491283613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 24}
+        - {x: -24, y: -24}
+        - {x: 24, y: -24}
+        - {x: 24, y: 24}
+      physicsShape:
+      - - {x: -24, y: 24}
+        - {x: -24, y: -24}
+        - {x: 24, y: -24}
+        - {x: 24, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f4bea055e173d942adc4f5eced62762
+      internalID: -2014143307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_12
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 15.5}
+        - {x: -16, y: -15.5}
+        - {x: 16, y: -15.5}
+        - {x: 16, y: 15.5}
+      physicsShape:
+      - - {x: -16, y: 15.5}
+        - {x: -16, y: -15.5}
+        - {x: 16, y: -15.5}
+        - {x: 16, y: 15.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3781ac6f76482d749b2821d4c8bfdeb8
+      internalID: 774097465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_13
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 32
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      physicsShape:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48abd88a5ff8c4f4b95aec2c71361892
+      internalID: -1807836599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_14
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 144
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16.5, y: 16}
+        - {x: -16.5, y: -16}
+        - {x: 16.5, y: -16}
+        - {x: 16.5, y: 16}
+      physicsShape:
+      - - {x: -16.5, y: 16}
+        - {x: -16.5, y: -16}
+        - {x: 16.5, y: -16}
+        - {x: 16.5, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96fe1515733821c4ab9069d6f7d47ab5
+      internalID: -1355642945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_15
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 144
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a646c89b865e544a132096108c666f
+      internalID: -1322648505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 145
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 7.5}
+        - {x: -8, y: -7.5}
+        - {x: 8, y: -7.5}
+        - {x: 8, y: 7.5}
+      physicsShape:
+      - - {x: -8, y: 7.5}
+        - {x: -8, y: -7.5}
+        - {x: 8, y: -7.5}
+        - {x: 8, y: 7.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5650faa7168cd3b43908f46f5ac3cb35
+      internalID: -1498821102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_17
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 128
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 15.5}
+        - {x: -16, y: -15.5}
+        - {x: 16, y: -15.5}
+        - {x: 16, y: 15.5}
+      physicsShape:
+      - - {x: -16, y: 15.5}
+        - {x: -16, y: -15.5}
+        - {x: 16, y: -15.5}
+        - {x: 16, y: 15.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d19f10daf873894e8875dd25cd7a7f5
+      internalID: -1540771736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_18
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 129
+        width: 16
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 23.5}
+        - {x: -8, y: -23.5}
+        - {x: 8, y: -23.5}
+        - {x: 8, y: 23.5}
+      physicsShape:
+      - - {x: -8, y: 23.5}
+        - {x: -8, y: -23.5}
+        - {x: 8, y: -23.5}
+        - {x: 8, y: 23.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b9189559871c7142847e793036156de
+      internalID: 25434568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_19
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 81
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 15.5}
+        - {x: -16, y: -15.5}
+        - {x: 16, y: -15.5}
+        - {x: 16, y: 15.5}
+      physicsShape:
+      - - {x: -16, y: 15.5}
+        - {x: -16, y: -15.5}
+        - {x: 16, y: -15.5}
+        - {x: 16, y: 15.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb1d6253313470940b0b34c1903cedf2
+      internalID: -1316015915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_20
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 80
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e0846a22c3b3294bad1e1ff851143f6
+      internalID: 828580730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_21
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      physicsShape:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4d31d5b6879e894a98d3fa20b42b56d
+      internalID: 513330645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_22
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 81
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 7}
+        - {x: -8, y: -7}
+        - {x: 8, y: -7}
+        - {x: 8, y: 7}
+      physicsShape:
+      - - {x: -8, y: 7}
+        - {x: -8, y: -7}
+        - {x: 8, y: -7}
+        - {x: 8, y: 7}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a59b669154eb224c80419a2ac56b976
+      internalID: -1096855625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 65
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 15}
+        - {x: -16, y: -15}
+        - {x: 16, y: -15}
+        - {x: 16, y: 15}
+      physicsShape:
+      - - {x: -16, y: 15}
+        - {x: -16, y: -15}
+        - {x: 16, y: -15}
+        - {x: 16, y: 15}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab923d556e55f5438acec1ece24e66f
+      internalID: -1814701686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_24
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 80
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2245a47d1f4a5234c96fce181feb2bff
+      internalID: -613540922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 17
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16.5, y: 15.5}
+        - {x: -16.5, y: -15.5}
+        - {x: 16.5, y: -15.5}
+        - {x: 16.5, y: 15.5}
+      physicsShape:
+      - - {x: -16.5, y: 15.5}
+        - {x: -16.5, y: -15.5}
+        - {x: 16.5, y: -15.5}
+        - {x: 16.5, y: 15.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07163c90b9ddd6a4999c5804f18efe49
+      internalID: 723173281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_26
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      physicsShape:
+      - - {x: -16, y: 16}
+        - {x: -16, y: -16}
+        - {x: 16, y: -16}
+        - {x: 16, y: 16}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e095a78c0c35d48bf32f5c1c813570
+      internalID: 581482188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      physicsShape:
+      - - {x: -24, y: 8}
+        - {x: -24, y: -8}
+        - {x: 24, y: -8}
+        - {x: 24, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d0166eabfe6d443ac9356251562636
+      internalID: 860104116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_28
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 0
+        width: 15
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -7.5, y: 24}
+        - {x: -7.5, y: -24}
+        - {x: 7.5, y: -24}
+        - {x: 7.5, y: 24}
+      physicsShape:
+      - - {x: -7.5, y: 24}
+        - {x: -7.5, y: -24}
+        - {x: 7.5, y: -24}
+        - {x: 7.5, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf88ca65bbd3de4bb8bad99b15a9439
+      internalID: 1717112465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_29
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 17
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -7.5, y: 7.5}
+        - {x: -7.5, y: -7.5}
+        - {x: 7.5, y: -7.5}
+        - {x: 7.5, y: 7.5}
+      physicsShape:
+      - - {x: -7.5, y: 7.5}
+        - {x: -7.5, y: -7.5}
+        - {x: 7.5, y: -7.5}
+        - {x: 7.5, y: 7.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea81f2ec07b39cd4694dd98826dd9cd1
+      internalID: -300561670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_30
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 16
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 7.5}
+        - {x: -8, y: -7.5}
+        - {x: 8, y: -7.5}
+        - {x: 8, y: 7.5}
+      physicsShape:
+      - - {x: -8, y: 7.5}
+        - {x: -8, y: -7.5}
+        - {x: 8, y: -7.5}
+        - {x: 8, y: 7.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c23f2c249069c5468e800e6a407a87d
+      internalID: -358414448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_31
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 15
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -7.5, y: 24}
+        - {x: -7.5, y: -24}
+        - {x: 7.5, y: -24}
+        - {x: 7.5, y: 24}
+      physicsShape:
+      - - {x: -7.5, y: 24}
+        - {x: -7.5, y: -24}
+        - {x: 7.5, y: -24}
+        - {x: 7.5, y: 24}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74c321fab84fdcc4881e0470b064b074
+      internalID: -1660553997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Terrain (16x16)_32
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15.5, y: 15}
+        - {x: -15.5, y: -15}
+        - {x: 15.5, y: -15}
+        - {x: 15.5, y: 15}
+      physicsShape:
+      - - {x: -15.5, y: 15}
+        - {x: -15.5, y: -15}
+        - {x: 15.5, y: -15}
+        - {x: 15.5, y: 15}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857fb2d14b21a3b4fb6ff59207b6094f
+      internalID: 1929640055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline:
+    - - {x: -96, y: -38}
+      - {x: -176, y: -38}
+      - {x: -176, y: -88}
+      - {x: -125, y: -88}
+      - {x: -125, y: -75}
+      - {x: -96, y: -74}
+      - {x: -94, y: -72}
+      - {x: -94, y: -40}
+    - - {x: 0, y: -38}
+      - {x: -80, y: -38}
+      - {x: -82, y: -40}
+      - {x: -82, y: -88}
+      - {x: -29, y: -88}
+      - {x: -29, y: -74}
+      - {x: 2, y: -73}
+      - {x: 2, y: -40}
+    - - {x: 14, y: -40}
+      - {x: 14, y: -74}
+      - {x: 30, y: -75}
+      - {x: 30, y: -88}
+      - {x: 82, y: -88}
+      - {x: 82, y: -40}
+      - {x: 80, y: -38}
+      - {x: 16, y: -38}
+    - - {x: 94, y: -40}
+      - {x: 95, y: -74}
+      - {x: 110, y: -74}
+      - {x: 110, y: -88}
+      - {x: 162, y: -88}
+      - {x: 162, y: -40}
+      - {x: 160, y: -38}
+      - {x: 96, y: -38}
+    - - {x: -94, y: 24}
+      - {x: -96, y: 26}
+      - {x: -176, y: 26}
+      - {x: -176, y: -26}
+      - {x: -128, y: -26}
+      - {x: -126, y: -24}
+      - {x: -126, y: -11}
+      - {x: -96, y: -10}
+      - {x: -94, y: -8}
+    - - {x: 2, y: 24}
+      - {x: 0, y: 26}
+      - {x: -80, y: 26}
+      - {x: -82, y: 24}
+      - {x: -82, y: -24}
+      - {x: -80, y: -26}
+      - {x: -32, y: -26}
+      - {x: -30, y: -24}
+      - {x: -30, y: -11}
+      - {x: 0, y: -10}
+      - {x: 2, y: -8}
+    - - {x: 16, y: 26}
+      - {x: 14, y: 24}
+      - {x: 14, y: -10}
+      - {x: 30, y: -10}
+      - {x: 30, y: -26}
+      - {x: 80, y: -26}
+      - {x: 82, y: -24}
+      - {x: 82, y: 24}
+      - {x: 80, y: 26}
+    - - {x: 94, y: 24}
+      - {x: 94, y: -24}
+      - {x: 96, y: -26}
+      - {x: 147, y: -26}
+      - {x: 147, y: -11}
+      - {x: 176, y: -12}
+      - {x: 176, y: 26}
+      - {x: 96, y: 26}
+    - - {x: -176, y: 88}
+      - {x: -176, y: 38}
+      - {x: -127, y: 38}
+      - {x: -126, y: 54}
+      - {x: -94, y: 55}
+      - {x: -94, y: 88}
+    - - {x: 2, y: 88}
+      - {x: -82, y: 88}
+      - {x: -82, y: 40}
+      - {x: -80, y: 38}
+      - {x: -32, y: 38}
+      - {x: -30, y: 40}
+      - {x: -30, y: 53}
+      - {x: 0, y: 54}
+      - {x: 2, y: 56}
+    - - {x: 14, y: 54}
+      - {x: 29, y: 53}
+      - {x: 29, y: 38}
+      - {x: 82, y: 38}
+      - {x: 82, y: 88}
+      - {x: 14, y: 88}
+    - - {x: 97, y: 58}
+      - {x: 94, y: 55}
+      - {x: 94, y: 52}
+      - {x: 97, y: 49}
+      - {x: 143, y: 49}
+      - {x: 146, y: 52}
+      - {x: 146, y: 55}
+      - {x: 143, y: 58}
+    - - {x: 97, y: 74}
+      - {x: 94, y: 71}
+      - {x: 94, y: 68}
+      - {x: 97, y: 65}
+      - {x: 143, y: 65}
+      - {x: 146, y: 68}
+      - {x: 146, y: 71}
+      - {x: 143, y: 74}
+    - - {x: 94, y: 88}
+      - {x: 94, y: 81}
+      - {x: 146, y: 81}
+      - {x: 146, y: 88}
+    physicsShape:
+    - - {x: -96, y: -38}
+      - {x: -176, y: -38}
+      - {x: -176, y: -88}
+      - {x: -125, y: -88}
+      - {x: -125, y: -75}
+      - {x: -96, y: -74}
+      - {x: -94, y: -72}
+      - {x: -94, y: -40}
+    - - {x: 0, y: -38}
+      - {x: -80, y: -38}
+      - {x: -82, y: -40}
+      - {x: -82, y: -88}
+      - {x: -29, y: -88}
+      - {x: -29, y: -75}
+      - {x: 2, y: -73}
+      - {x: 2, y: -40}
+    - - {x: 14, y: -40}
+      - {x: 15, y: -74}
+      - {x: 30, y: -75}
+      - {x: 30, y: -88}
+      - {x: 82, y: -88}
+      - {x: 82, y: -40}
+      - {x: 80, y: -38}
+      - {x: 16, y: -38}
+    - - {x: 94, y: -40}
+      - {x: 95, y: -74}
+      - {x: 109, y: -75}
+      - {x: 110, y: -88}
+      - {x: 162, y: -88}
+      - {x: 162, y: -40}
+      - {x: 160, y: -38}
+      - {x: 96, y: -38}
+    - - {x: -94, y: 24}
+      - {x: -96, y: 26}
+      - {x: -176, y: 26}
+      - {x: -176, y: -26}
+      - {x: -128, y: -26}
+      - {x: -126, y: -24}
+      - {x: -126, y: -11}
+      - {x: -96, y: -10}
+      - {x: -94, y: -8}
+    - - {x: 2, y: 24}
+      - {x: 0, y: 26}
+      - {x: -80, y: 26}
+      - {x: -82, y: 24}
+      - {x: -82, y: -24}
+      - {x: -80, y: -26}
+      - {x: -32, y: -26}
+      - {x: -30, y: -24}
+      - {x: -30, y: -11}
+      - {x: 0, y: -10}
+      - {x: 2, y: -8}
+    - - {x: 16, y: 26}
+      - {x: 14, y: 24}
+      - {x: 14, y: -11}
+      - {x: 30, y: -11}
+      - {x: 30, y: -26}
+      - {x: 80, y: -26}
+      - {x: 82, y: -24}
+      - {x: 82, y: 24}
+      - {x: 80, y: 26}
+    - - {x: 94, y: 24}
+      - {x: 94, y: -24}
+      - {x: 96, y: -26}
+      - {x: 147, y: -25}
+      - {x: 147, y: -12}
+      - {x: 176, y: -12}
+      - {x: 176, y: 26}
+      - {x: 96, y: 26}
+    - - {x: -176, y: 88}
+      - {x: -176, y: 38}
+      - {x: -128, y: 38}
+      - {x: -128, y: 55}
+      - {x: -94, y: 55}
+      - {x: -94, y: 88}
+    - - {x: 2, y: 88}
+      - {x: -82, y: 88}
+      - {x: -82, y: 40}
+      - {x: -80, y: 38}
+      - {x: -32, y: 38}
+      - {x: -30, y: 40}
+      - {x: -30, y: 54}
+      - {x: 0, y: 54}
+      - {x: 2, y: 56}
+    - - {x: 14, y: 52}
+      - {x: 28, y: 52}
+      - {x: 28, y: 38}
+      - {x: 82, y: 38}
+      - {x: 82, y: 88}
+      - {x: 14, y: 88}
+    - - {x: 97, y: 58}
+      - {x: 94, y: 55}
+      - {x: 94, y: 52}
+      - {x: 97, y: 49}
+      - {x: 143, y: 49}
+      - {x: 146, y: 52}
+      - {x: 146, y: 55}
+      - {x: 143, y: 58}
+    - - {x: 97, y: 74}
+      - {x: 94, y: 71}
+      - {x: 94, y: 68}
+      - {x: 97, y: 65}
+      - {x: 143, y: 65}
+      - {x: 146, y: 68}
+      - {x: 146, y: 71}
+      - {x: 143, y: 74}
+    - - {x: 94, y: 88}
+      - {x: 94, y: 81}
+      - {x: 146, y: 81}
+      - {x: 146, y: 88}
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Terrain (16x16)_0: -2028459688
+      Terrain (16x16)_1: -1434945956
+      Terrain (16x16)_10: 491283613
+      Terrain (16x16)_11: -2014143307
+      Terrain (16x16)_12: 774097465
+      Terrain (16x16)_13: -1807836599
+      Terrain (16x16)_14: -1355642945
+      Terrain (16x16)_15: -1322648505
+      Terrain (16x16)_16: -1498821102
+      Terrain (16x16)_17: -1540771736
+      Terrain (16x16)_18: 25434568
+      Terrain (16x16)_19: -1316015915
+      Terrain (16x16)_2: -167943155
+      Terrain (16x16)_20: 828580730
+      Terrain (16x16)_21: 513330645
+      Terrain (16x16)_22: -1096855625
+      Terrain (16x16)_23: -1814701686
+      Terrain (16x16)_24: -613540922
+      Terrain (16x16)_25: 723173281
+      Terrain (16x16)_26: 581482188
+      Terrain (16x16)_27: 860104116
+      Terrain (16x16)_28: 1717112465
+      Terrain (16x16)_29: -300561670
+      Terrain (16x16)_3: 168519024
+      Terrain (16x16)_30: -358414448
+      Terrain (16x16)_31: -1660553997
+      Terrain (16x16)_32: 1929640055
+      Terrain (16x16)_4: -1953536470
+      Terrain (16x16)_5: -335040982
+      Terrain (16x16)_6: 63201490
+      Terrain (16x16)_7: -1634030784
+      Terrain (16x16)_8: -740542615
+      Terrain (16x16)_9: 1564784460
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
